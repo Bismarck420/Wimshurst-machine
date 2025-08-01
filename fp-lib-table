@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "HV-Generator")(type "KiCad")(uri "${KIPRJMOD}/HV-Generator.pretty")(options "")(descr ""))
+)
